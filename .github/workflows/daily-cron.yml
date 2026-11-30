@@ -1,0 +1,13 @@
+name: Daily Cron Job
+
+on:
+  schedule:
+    - cron: '30 2 * * *'
+
+jobs:
+  daily-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Daily Message
+        run: echo "Daily cron job executed successfully!"
