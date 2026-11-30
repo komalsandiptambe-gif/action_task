@@ -1,0 +1,13 @@
+name: Cron Job Every 5 Minutes
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+
+jobs:
+  cron-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Cron Message
+        run: echo "Cron job executed successfully!"
